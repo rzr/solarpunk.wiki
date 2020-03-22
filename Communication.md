@@ -1,6 +1,6 @@
-## COMMUNICATION ##
+# COMMUNICATION
 
-### MORSE CODE ###
+## MORSE CODE
 
     A  .-   N  -.   1  .----       .  .-.-.-
     B  -... O  ---  2  ..---       ,  --..--
@@ -16,6 +16,8 @@
     L  .-.. Y  -.-- +  .-.-.       $  ...-..-
     M  --   Z  --.. =  -...-
 
-### RESOURCES ###
+## RESOURCES
 
-* <https://en.wikipedia.org/wiki/Esperanto>
+- <https://en.wikipedia.org/wiki/Esperanto>
+- <https://github.com/ssbc/ssb-server/wiki/Pub-servers#pub-has-website-which-gives-out-invites>
+
