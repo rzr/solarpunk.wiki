@@ -11,3 +11,7 @@ Minimal random notes to keep offline in case of...
 ```sh
 git clone https://github.com/rzr/solarpunk-bootstrap.wiki
 ```
+
+## INDEX
+
+* (Welcome page)[./Home]
