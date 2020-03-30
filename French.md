@@ -1,0 +1,2 @@
+- <https://www.reddit.com/r/effondrement/>
+- <https://download.kiwix.org/zim/wikipedia_fr_all_maxi.zim>
