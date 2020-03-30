@@ -14,6 +14,11 @@ but feel free to use or suggest any others.
 
 Plain text will be used the goal of the guide is to be replicable in physical world (printed or hand copied).
 
+Any tips can be added, but simplifation may occur later
+to keep the knowledge base smaller (eg: 100 printer pages)
+to focus only on "post survivalism" contents.
+
+
 ## PRINCIPLES
 
 - Minimalism and low tech is preferred
@@ -24,13 +29,17 @@ Plain text will be used the goal of the guide is to be replicable in physical wo
 
 - [[Community]] : society / psychology
 - [[Communication]]
-- [Health]
-- [Food]
-- [Agriculture]
-- [Energy]
-- [Transports]
+- [[Health]]
+- [[Feed]]
+- [[Agriculture]]
+- [[Habitation]]
+- [[Energy]]
+- [[Transport]]
+- [[Hardware]]
 
 ## RESOURCES
 
 - <https://en.wikipedia.org/wiki/Solarpunk>
-
+- <https://f-droid.org/packages/org.ligi.survivalmanual/>
+- <https://wiki.opensourceecology.org/wiki/Civilization_Starter_Kit_DVD_v0.01>
+- <https://en.wikipedia.org/wiki/Jugaad>
